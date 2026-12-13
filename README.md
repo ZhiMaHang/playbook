@@ -135,3 +135,12 @@ claude --plugin-dir /path/to/playbook          # 直接加载,免安装
 /plugin marketplace add /path/to/playbook      # 走完整市场流程
 /plugin install playbook@playbook
 ```
+
+## 维护方与配套公开资源
+
+本仓库由[智码航](https://zhimahang.com/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=home)维护。配套的在线免费工具、模板与实测数据：
+
+- [AI 爬虫放行自查](https://zhimahang.com/tools/ai-crawler-check/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=crawler_check)：粘贴 `robots.txt`，浏览器本地检查 14 个抓取器是否放行
+- [GEO 资料下载（CSV 模板）](https://zhimahang.com/resources/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=resources)：题库模板、周报样例、发布登记与整改清单模板
+- [中文 AI 引擎信源月榜](https://zhimahang.com/data/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=data)（开源数据集：[ZhiMaHang/chinese-ai-engine-sources](https://github.com/ZhiMaHang/chinese-ai-engine-sources)）
+- [引见 YinJen](https://zhimahang.com/tools/yinjen/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=yinjen)：覆盖 12 个 AI 引擎的品牌可见度监测平台
