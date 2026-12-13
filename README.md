@@ -141,6 +141,9 @@ claude --plugin-dir /path/to/playbook          # 直接加载,免安装
 本仓库由[智码航](https://zhimahang.com/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=home)维护。配套的在线免费工具、模板与实测数据：
 
 - [AI 爬虫放行自查](https://zhimahang.com/tools/ai-crawler-check/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=crawler_check)：粘贴 `robots.txt`，浏览器本地检查 14 个抓取器是否放行
+- [llms.txt 在线检测与生成器](https://zhimahang.com/tools/llms-txt-generator/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=llmstxt)：粘贴现有 `llms.txt` 跑 8 项规范体检，或按规范一键生成并下载（本地计算）
+- [GEO 监测题库自测生成器](https://zhimahang.com/tools/question-set-builder/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=qset)：选行业模板起草 15～20 道分层监测题，导出标准 8 列 CSV（本地计算）
+- [网页 AI 可引用性快检](https://zhimahang.com/tools/geo-page-checklist/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=geochecklist)：粘贴 HTML 源码或文章草稿，本地跑 10 项直出、结构、Schema 与合规快检
 - [GEO 资料下载（CSV 模板）](https://zhimahang.com/resources/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=resources)：题库模板、周报样例、发布登记与整改清单模板
 - [中文 AI 引擎信源月榜](https://zhimahang.com/data/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=data)（开源数据集：[ZhiMaHang/chinese-ai-engine-sources](https://github.com/ZhiMaHang/chinese-ai-engine-sources)）
 - [引见 YinJen](https://zhimahang.com/tools/yinjen/?utm_source=github&utm_medium=readme&utm_campaign=playbook&utm_content=yinjen)：覆盖 12 个 AI 引擎的品牌可见度监测平台
